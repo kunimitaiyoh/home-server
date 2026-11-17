@@ -28,13 +28,17 @@ home-manager switch -b backup --flake ./nix#radio
 
 These tools are intentionally outside Ansible and Home Manager because they update themselves.
 
-- Codex CLI: requires `bubblewrap` for sandboxing, which Ansible installs.
+### Codex CLI
+
+Codex CLI requires `bubblewrap` for sandboxing, which Ansible installs.
 
 ```bash
 curl -fsSL https://chatgpt.com/codex/install.sh | sh
 ```
 
-- Happier (happier.dev): the CLI and its daemon live under `~/.happier`. The daemon runs as a `systemd --user` service; Ansible enables lingering for each user so it starts at boot without a login. Set `HAPPIER_NO_PATH_UPDATE=1` because the installer tries to append to `~/.bashrc`, which Home Manager manages as a read-only symlink; `~/.local/bin` is already on `PATH`.
+### Happier
+
+Happier (happier.dev) keeps its CLI and daemon under `~/.happier`. The daemon runs as a `systemd --user` service; Ansible enables lingering for each user so it starts at boot without a login. Set `HAPPIER_NO_PATH_UPDATE=1` because the installer tries to append to `~/.bashrc`, which Home Manager manages as a read-only symlink; `~/.local/bin` is already on `PATH`.
 
 ```bash
 HAPPIER_NO_PATH_UPDATE=1 bash -c "$(curl -fsSL https://happier.dev/install)"
