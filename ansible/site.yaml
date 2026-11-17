@@ -114,6 +114,12 @@
         key: "{{ lookup('file', 'files/users/' ~ item.name ~ '/authorized_keys') }}"
       loop: "{{ users }}"
 
+    - name: Enable lingering
+      ansible.builtin.command:
+        cmd: loginctl enable-linger {{ item.name }}
+        creates: /var/lib/systemd/linger/{{ item.name }}
+      loop: "{{ users }}"
+
     - name: Install Avahi
       ansible.builtin.apt:
         name: avahi-daemon

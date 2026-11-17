@@ -34,6 +34,12 @@ These tools are intentionally outside Ansible and Home Manager because they upda
 curl -fsSL https://chatgpt.com/codex/install.sh | sh
 ```
 
+- Happier (happier.dev): the CLI and its daemon live under `~/.happier`. The daemon runs as a `systemd --user` service; Ansible enables lingering for each user so it starts at boot without a login. Set `HAPPIER_NO_PATH_UPDATE=1` because the installer tries to append to `~/.bashrc`, which Home Manager manages as a read-only symlink; `~/.local/bin` is already on `PATH`.
+
+```bash
+HAPPIER_NO_PATH_UPDATE=1 bash -c "$(curl -fsSL https://happier.dev/install)"
+```
+
 ## Remote Desktop
 
 Ansible installs Ubuntu Desktop and enables GNOME Remote Desktop's Remote Login (RDP) together with GDM. Port 3389 is not opened in UFW; connect through an SSH tunnel.
