@@ -80,6 +80,7 @@
     source = ./home/.agents/skills;
     recursive = true;
   };
+  home.file.".claude/skills/ask-questions".source = ./home/.claude/skills/ask-questions;
   home.file.".claude/skills/import-conversation".source = ./home/.claude/skills/import-conversation;
   home.file.".agents/skills".source = ./home/.agents/skills;
   home.file.".codex/AGENTS.md".source = ./home/.agents/AGENTS.md;
