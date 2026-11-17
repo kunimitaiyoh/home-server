@@ -11,6 +11,16 @@
       community.general.timezone:
         name: "{{ timezone }}"
 
+    - name: Generate system locale
+      community.general.locale_gen:
+        name: en_US.UTF-8
+
+    - name: Set system locale
+      ansible.builtin.copy:
+        content: "LANG=en_US.UTF-8\n"
+        dest: /etc/locale.conf
+        mode: "0644"
+
     - name: Deploy Netplan configuration
       ansible.builtin.template:
         src: templates/50-ansible.yaml.j2

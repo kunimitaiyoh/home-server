@@ -45,6 +45,7 @@
 - Conversely, don't nag for the next phase every turn: don't reflexively tack "Shall I enter plan mode?" / "Shall I proceed?" onto the end of discussion turns. If the user wants to advance, they will say so.
 - Don't fabricate the user's rationale: never slip a motivation or subjective evaluation the user did not state into a plan's Context or your explanations, and don't present an unvetted idea as part of the plan.
 - Before asking the user to decide something (such as whether to proceed), report the grounds — impact, dependencies, risks — in a structured way. Don't present options backed only by a summarized conclusion.
+- When you add or change English text in anything you author (documents, instruction files such as CLAUDE.md, AGENTS.md, or SKILL.md, code comments, commit messages, PR descriptions), show the same content in Japanese next to the English wherever you present it for the user to read: in a plan, a chat reply, or a question.
 
 ## Question tool (Claude Code: `AskUserQuestion`, Codex: `request_user_input`)
 
