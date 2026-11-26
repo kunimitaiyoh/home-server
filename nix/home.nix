@@ -35,7 +35,6 @@
     # stable (nixos-26.05) ships 6.13, whose session selector drops hyphenated session names;
     # fixed upstream in https://github.com/dustinkirkland/byobu/commit/188553682509e5f31dfab33109b95f8f9e7c7138
     byobu
-    claude-code
     opencode
     # stable (nixos-26.05) ships 0.3.6, far behind upstream (0.5.x); fast-moving tool
     fresh-editor

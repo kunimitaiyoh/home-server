@@ -13,7 +13,6 @@
       system = "x86_64-linux";
       allowUnfreePredicate = pkg: builtins.elem (nixpkgs.lib.getName pkg) [
         "terraform"
-        "claude-code"
       ];
       pkgs = import nixpkgs {
         inherit system;
