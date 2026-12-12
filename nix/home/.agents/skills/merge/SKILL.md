@@ -146,6 +146,10 @@ side), do not fix it; report the judgment and its grounds.
 Write the report in the language of the conversation, always, after the merge
 completes — even when everything resolved obviously.
 
+Refer to the merge base and the sides of the merge as `base`, `ours`, and
+`theirs`, verbatim. These terms have no established translation: never
+translate them, whatever the language of the report.
+
 1. Summary: the merged commits, the resulting merge commit, its parent count,
    the number of conflicted files, the number of non-obvious judgments, and
    the verification results.

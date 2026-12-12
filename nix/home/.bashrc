@@ -16,8 +16,8 @@ HISTCONTROL=ignoreboth
 shopt -s histappend
 
 # for setting history length see HISTSIZE and HISTFILESIZE in bash(1)
-HISTSIZE=1000
-HISTFILESIZE=2000
+HISTSIZE=100000
+HISTFILESIZE=200000
 
 # check the window size after each command and, if necessary,
 # update the values of LINES and COLUMNS.
@@ -75,7 +75,7 @@ esac
 . /usr/lib/git-core/git-sh-prompt
 GIT_PS1_SHOWDIRTYSTATE=1
 GIT_PS1_SHOWCOLORHINTS=1
-PROMPT_COMMAND="__git_ps1 '$prompt_pre' '\\\$ '"
+PROMPT_COMMAND="__git_ps1 '$prompt_pre' '\\\$ '; history -a"
 unset prompt_pre color_prompt force_color_prompt
 
 # enable color support of ls and also add handy aliases

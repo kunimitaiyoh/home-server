@@ -1,6 +1,7 @@
 # Plan mode
 
 - While plan mode is active, always produce or update a plan no matter how trivial the change seems, and use no implementation tools until ExitPlanMode.
+- Even in auto mode, always go through plan mode before changing code, unless the change is a minor one of no more than a few lines in a single file.
 
 # AskUserQuestion
 
